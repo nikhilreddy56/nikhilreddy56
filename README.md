@@ -10,5 +10,5 @@ I enjoy designing CI/CD pipelines that ship faster with confidence, integrating 
 When I’m not optimizing pipelines or tuning clusters, I’m exploring better ways to improve cloud security, scalability, and operational excellence.
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/nc018" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/nikhil-cherukupally/" height="30" width="40" /></a>
+
 </p>
